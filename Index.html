@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Afgan &amp; Aidil Save the Environment through Robotics &amp; AI — MTsN 44 Jakarta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0E3B2A;
+  --green-light:#1B6B4B;
+  --gold:#C6981F;
+  --bg:#F7F5EE;
+  --card:#FFFFFF;
+  --text:#222222;
+  --muted:#5C6B62;
+  --line:#E1DDCE;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{
+  font-family:'Inter', sans-serif;
+  background: #ffe1e1;;
+  color:var(--text);
+  line-height:1.6;
+}
+h1,h2,h3{font-family:'Poppins', sans-serif; color:var(--green);}
+img{max-width:100%; display:block;}
+.kotaks{max-width:1000px; margin:0 auto; padding:0 20px;}
+a{color:inherit;}
+
+/* header */
+header{
+  background:var(--green);
+  color:#fff;
+  padding:16px 0;
+}
+.nav{display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between;  gap:15px;}
+.brand{display:flex; align-items:center; gap:12px;}
+.brand img{height:44px; background:#fff; border-radius:8px; padding:3px;}
+.brand span{font-weight:600; font-size:15px;}
+nav.links{display:flex; gap:18px; font-size:14px;}
+nav.links a{text-decoration:none; color:#EAF2EC;}
+nav.links a:hover{color:var(--gold);}
+
+/* hero */
+.hero{
+  background:var(--green-light);
+  color:#fff;
+  padding:60px 0;
+  text-align:center;
+}
+.hero .eyebrow{
+  font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--gold);
+  margin-bottom:10px;
+}
+.hero h1{
+  color:#fff;
+  font-size:clamp(28px,4vw,42px);
+  max-width:750px;
+  margin:0 auto 16px;
+}
+.hero p{max-width:600px; margin:0 auto 24px; color:#E4EEE8;}
+.btn{
+  display:inline-block; background:var(--gold); color:#2A2100; font-weight:600;
+  padding:12px 26px; border-radius:8px; text-decoration:none;
+}
+.btn:hover{opacity:.9;}
+
+/* sections */
+section{padding:56px 0;}
+.section-title{text-align:center; margin-bottom:36px;}
+.section-title h2{font-size:28px; margin-bottom:8px;}
+.section-title p{color:var(--muted); max-width:600px; margin:0 auto;}
+
+/* tentang */
+.about-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; text-align:center;}
+.about-card{
+  background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px;
+}
+.about-card .icon{font-size:26px; margin-bottom:10px;}
+.about-card h3{font-size:16px; margin-bottom:6px;}
+.about-card p{font-size:13.5px; color:var(--muted);}
+
+/* SDG cards */
+.sdg-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px;}
+.sdg-card{
+  background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px;
+}
+.sdg-head{display:flex; align-items:center; gap:12px; margin-bottom:10px;}
+.sdg-num{
+  width:40px; height:40px; border-radius:50%; color:#fff; font-weight:700;
+  display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:14px;
+}
+.sdg-card h3{font-size:16px;}
+.sdg-card .en{font-size:12px; color:var(--muted); display:block;}
+.sdg-card p{font-size:13.5px; margin:10px 0; color:var(--muted);}
+.sdg-card ul{margin:0; padding-left:18px; font-size:13.5px;}
+.sdg-card ul li{margin-bottom:4px;}
+.badge{
+  display:inline-block; font-size:11px; background:var(--bg); color:var(--green);
+  border:1px solid var(--line); padding:2px 8px; border-radius:20px; margin-bottom:8px;
+}
+
+/* adiwiyata */
+.adiwiyata{
+  display:grid; grid-template-columns:180px 1fr; gap:30px; align-items:center;
+  background:var(--card); border:1px solid var(--line); border-radius:12px; padding:30px;
+}
+.adiwiyata img{margin:0 auto;}
+.adiwiyata p{color:var(--muted); font-size:14.5px; margin-top:10px;}
+
+/* footer */
+footer{
+  background:var(--green); color:#EAF2EC; padding:30px 0; text-align:center; font-size:13px;
+}
+footer .foot-logos{display:flex; justify-content:center; gap:16px; margin-bottom:14px;}
+footer img{height:40px; background:#fff; border-radius:6px; padding:3px;}
+
+/* responsive */
+@media (max-width:700px){
+  .about-grid{grid-template-columns:1fr;}
+  .adiwiyata{grid-template-columns:1fr; text-align:center;}
+  nav.links{width:100%; justify-content:center;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kotaks nav">
+    <div class="brand">
+      <img src="logoMTsN44.png" alt="Logo MTsN 44 Jakarta">
+      <img src="logo-adiwiyata.png" alt="Logo Adiwiyata" style="height: 45px;">
+      <span>MTsN 44 Jakarta</span>
+    </div>
+    <nav class="links">
+      <a href="#tentang">tahap</a>
+      <a href="#sdg">SDG</a>
+      <a href="#adiwiyata">Adiwiyata</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="kotaks">
+    <div class="eyebrow">Creative Coding Senior</div>
+    <h1>Save the Environment through Robotics &amp; Artificial Intelligence</h1>
+    <p>Artificial intelligence & Robotics itu bisa kita gunakan dalam keseharian kita, seperti kita yang yang menggunaankan AI untuk membantu kita dalam persoalan lingkungan  </p>
+    <a href="#sdg" class="btn">Lihat Fokus SDG</a>
+  </div>
+</div>
+
+<section id="tentang">
+  <div class="kotaks">
+    <div class="section-title">
+      <h2>Tahap tahap</h2>
+      <p>beberapa tahap yang harus dilalui ketika melakukan proyek, ada 3 tahap yaitu:</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="icon">📡</div>
+        <h3>1. Penalaran</h3>
+        <p>Mengumpalkan setiap informasi/data yang ada di lingkungan sekitar kita</p>
+      </div>
+      <div class="about-card">
+        <div class="icon">🧠</div>
+        <h3>2. bepikir untuk mengambil kesimpulan</h3>
+        <p>Menjadikan informasi atau data yang sudah dikumpulkan untuk bisa di jadikan kesimpulan </p>
+      </div>
+      <div class="about-card">
+        <div class="icon">🤖</div>
+        <h3>3. melakukan aksi nyata di lingkungan</h3>
+        <p>melakukan sesuatu yang nyata di lingkungan sekitar dengan kesimpulan yang sudah di ambil</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sdg" style="background:var(--card); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="kotaks">
+    <div class="section-title">
+      <h2>Fokus SDG</h2>
+      <p>Lima SDG inti dari brief tantangan, ditambah dua SDG tambahan.</p>
+    </div>
+    <div class="sdg-grid">
+
+      <div class="sdg-card">
+        <div class="sdg-head">
+          <div class="sdg-num" style="background:#FCC30B; color:#4A3900;">7</div>
+          <div><h3>Energi Ramah Lingkungan</h3><span class="en">Environmentally Friendly Energy</span></div>
+        </div>
+        <p>Pemanfaatan panel surya dan penggunaan alat untuk prediksi cuaca.</p>
+        <ul>
+          <li>Pembuatan listrik dengan panel surya</li>
+          <li>Menggunakan alat untuk memprediksi cuaca untuk efesiensi energi</li>
+        </ul>
+      </div>
+
+      <div class="sdg-card">
+        <div class="sdg-head">
+          <div class="sdg-num" style="background:#BF8B2E;">12</div>
+          <div><h3>Konsumsi &amp; Produksi Bertanggung Jawab</h3><span class="en">Responsible Consumption &amp; Production</span></div>
+        </div>
+        <p>Pengelolaan sampah yang lebih cerdas dan efisien.</p>
+        <ul>
+          <li>Mengklasifikasikan jenis sampah dengan AI</li>
+          <li>Membuat lengan robot penyortir otomatis</li>
+        </ul>
+      </div>
+
+      <div class="sdg-card">
+        <div class="sdg-head">
+          <div class="sdg-num" style="background:#3F7E44;">13</div>
+          <div><h3>Penanganan Perubahan Iklim</h3><span class="en">Climate Action</span></div>
+        </div>
+        <p>Pemantauan iklim untuk mendata dan Membuat keputusan yang lebih baik.</p>
+        <ul>
+          <li>Menggunakan sensor suhu &amp; kualitas udara</li>
+          <li>Memprediksi tren emisi karbon melewati AI</li>
+        </ul>
+      </div>
+
+      <div class="sdg-card">
+        <div class="sdg-head">
+          <div class="sdg-num" style="background:#0A97D9;">14</div>
+          <div><h3>Ekosistem Perairan</h3><span class="en">Life Below Water</span></div>
+        </div>
+        <p>Menjaga kebersihan sungai dan laut dari sampah plastik.</p>
+        <ul>
+          <li>Membuat perahu otomatis pengumpul sampah</li>
+          <li>Robot pendeteksi sampah</li>
+        </ul>
+      </div>
+
+      <div class="sdg-card">
+        <div class="sdg-head">
+          <div class="sdg-num" style="background:#56C02B; color:#173B0C;">15</div>
+          <div><h3>Ekosistem Daratan</h3><span class="en">Life on Land</span></div>
+        </div>
+        <p>Pemantauan hutan dan lahan untuk mencegah kerusakan.</p>
+        <ul>
+          <li>Membuat drone AI pemantau deforestasi</li>
+          <li>Menggunakan sensor kelembapan tanah untuk irigasi cerdas</li>
+        </ul>
+      </div>
+
+      <div class="sdg-card">
+        <div class="sdg-head">
+          <div class="sdg-num" style="background:#26BDE2; color:#063B47;">6</div>
+          <div><h3>Air Bersih &amp; Sanitasi</h3><span class="en">Clean Water &amp; Sanitation</span></div>
+        </div>
+        <span class="badge">SDG tambahan</span>
+        <p>Kualitas air dan sanitasi yang perlu dipantau berkala.</p>
+        <ul>
+          <li>Menggunakan sensor pH &amp; kekeruhan air</li>
+          <li>Membuat sistem peringatan pencemaran otomatis</li>
+        </ul>
+      </div>
+
+      <div class="sdg-card">
+        <div class="sdg-head">
+          <div class="sdg-num" style="background:#FD9D24; color:#4A2E00;">11</div>
+          <div><h3>Kota &amp; Permukiman Berkelanjutan</h3><span class="en">Sustainable Cities</span></div>
+        </div>
+        <span class="badge">SDG tambahan</span>
+        <p>Pengelolaan sampah dan lalu lintas di area padat.</p>
+        <ul>
+          <li>Menggunakan lampu lalu lintas adaptif dengan AI</li>
+          <li>Membuat tempat sampah pintar yang melapor otomatis</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="adiwiyata">
+  <div class="kotaks">
+    <div class="section-title">
+      <h2>Sekolah Adiwiyata</h2>
+      <p>Menghubungkan budaya peduli kepada lingkungan sekolah dengan teknologi.</p>
+    </div>
+    <div class="adiwiyata">
+      <img src="logo-adiwiyata.png" alt="Logo Adiwiyata">
+      <div>
+        <p>Program Adiwiyata mendorong sekolah untuk membangun budaya peduli kepada lingkungan sekolah dan sekitar. Tantangan Creative Coding Senior ini sebagai perwujudan nyata semangat tersebut, menghubungkan kebiasaan ramah lingkungan dengan teknologi dan AI.</p>
+        <p>MTsN 44 Jakarta membawa visi <em>Madrasah Qurani, Unggul, dan Berwawasan Global</em> dengan nilai <em>Berilmu &amp; Berakhlak</em>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="kotaks">
+    <div class="foot-logos">
+      <img src="logoMTsN44.png" alt="Logo MTsN 44 Jakarta">
+      <img src="logo-adiwiyata.png" alt="Logo Adiwiyata">
+    </div>
+    <p>&copy; 2026 MTsN 44 Jakarta &middot; Creative Coding Senior</p>
+    <p>Afgan Kemal Arfisyah &amp; Aidil Ghifari Shareza (9.3)</p>
+  </div>
+</footer>
+
+</body>
+</html>
